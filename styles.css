@@ -1,0 +1,70 @@
+.container {
+  width: 90%;
+  height: auto;
+  max-width: 600px;
+  background: rgb(43, 46, 49);
+  margin: 200px auto;
+  padding: 2rem;
+  border-radius: 0.8rem;
+}
+body {
+  background-color: rgb(51, 52, 55);
+  color: rgb(226, 183, 17);
+  font-family: "poppins", sans-serif;
+}
+
+.container h1 {
+  font-size: 2rem;
+  font-weight: 500;
+}
+.quiz {
+  padding: 1.5rem 0;
+}
+.quiz h2 {
+  font-size: 1.2rem;
+}
+.btn {
+  background-color: rgb(245, 245, 220);
+  border: 1px solid rgb(43, 46, 49);
+  width: 100%;
+  padding: 0.5rem;
+  padding-top: 0.8rem;
+  border-radius: 0.3rem;
+  margin: 1rem auto;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  transition: all 0.4s;
+}
+/* .btn:hover {
+  background-color: rgb(43, 46, 49);
+  color: rgb(245, 245, 220);
+  border-color: rgb(245, 245, 220);
+} */
+#next-btn {
+  width: 7rem;
+  padding: 0.4rem;
+  border-radius: 0.3rem;
+  transition: all 0.3s;
+  margin: 0 auto;
+  display: block;
+}
+/* #next-btn:hover {
+  background-color: rgb(43, 46, 49);
+  color: rgb(245, 245, 220);
+  border-color: rgb(245, 245, 220); 
+}
+  */
+.correct {
+  transition: all 0.3s;
+  background-color: rgb(68, 174, 68);
+}
+.wrong {
+  transition: all 0.3s;
+  background-color: rgb(174, 68, 68);
+}
+.score {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+}
